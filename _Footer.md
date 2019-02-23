@@ -1,0 +1,5 @@
+[![made with](https://img.shields.io/badge/made%20wih-discord.js-blue.svg)](https://discord.js.org/#/)
+![GitHub followers](https://img.shields.io/github/followers/samilawson.svg?label=follow&style=social)
+![GitHub forks](https://img.shields.io/github/forks/samilawson/kyros.svg?label=fork&style=social)
+![GitHub stars](https://img.shields.io/github/stars/samilawson/kyros.svg?style=social)
+![Twitter Follow](https://img.shields.io/twitter/follow/slawsonfc.svg?style=social)
