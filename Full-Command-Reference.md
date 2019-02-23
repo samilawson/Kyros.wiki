@@ -39,7 +39,7 @@ Shows your last.fm user info. Requires that your last.fm username is set using t
 
 Sends a link to use to invite the bot with.
 
-### **`news <cnn, hacker-news, techradar, polygon, washington-post, buzzfeed, the-verge, time, daily-mail, wsj, nytimes, google, espn, reddit, cnbc, bbc, associated-press, mashable, national-geographic`**
+### **`news <cnn, hacker-news, techradar, polygon, washington-post, buzzfeed, the-verge, time, daily-mail, wsj, nytimes, google, espn, reddit, cnbc, bbc, associated-press, mashable, national-geographic>`**
 
 Shows the top five news stories from the given source. No default.
 
